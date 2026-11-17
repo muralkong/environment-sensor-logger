@@ -1,0 +1,2 @@
+# Optional; not required for --demo or CSV analysis.
+pyserial>=3.5,<4

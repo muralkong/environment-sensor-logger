@@ -1,0 +1,11 @@
+{
+  "vref_v": 5.0,
+  "adc_bits": 14,
+  "high_c": 35.0,
+  "release_c": 33.0,
+  "trip_delay_s": 3.0,
+  "recovery_delay_s": 5.0,
+  "gap_threshold_s": 2.5,
+  "valid_min_c": -40.0,
+  "valid_max_c": 125.0
+}

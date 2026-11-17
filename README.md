@@ -84,3 +84,9 @@ PC 변환/분석 로직과 합성 데모는 단위시험 및 실행으로 확인
 - [Arduino UNO R4 Minima ADC Resolution](https://docs.arduino.cc/tutorials/uno-r4-minima/adc-resolution/): `analogReadResolution(14)` 사용.
 - [Analog Devices TMP36 제품 정보](https://www.analog.com/en/products/tmp36.html)
 - [Analog Devices TMP35/TMP36/TMP37 데이터시트](https://www.analog.com/media/en/technical-documentation/data-sheets/TMP35_36_37.pdf): TMP36의 전압-온도 특성, 범위, 전원 및 배치 지침.
+
+## 자동 검증과 Windows 실행 파일
+
+`main`에 push하면 [Linux 시험·데모](https://github.com/muralkong/environment-sensor-logger/actions/workflows/test.yml)와 [Windows EXE 빌드](https://github.com/muralkong/environment-sensor-logger/actions/workflows/windows-exe.yml)가 실행됩니다. Windows 워크플로는 단위시험 → EXE 빌드 → EXE 명령줄 데모 실행을 거칩니다. 실제 성공 여부는 해당 Actions 실행 결과에서 확인합니다.
+
+성공한 Windows 실행의 **Artifacts**에서 `environment-sensor-logger-windows` ZIP을 내려받아 전체를 압축 해제하고 `dist/run_demo_windows.bat`을 실행합니다. 결과물 보관 기간은 14일이며, 소스 실행과 직접 재빌드 방법은 [BUILDING.md](BUILDING.md)에 있습니다.
